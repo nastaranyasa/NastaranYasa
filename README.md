@@ -50,6 +50,11 @@ Achievements & Recognition
 * 🏅 Recognized and honored by the Governor of South Khorasan Province
 
 Beyond Technology
+<p align="center">
+  <img src="./assets/nastaranyasa-linux-pixel-signature-fixed.gif"
+       width="640"
+       alt="Nastaranyasa Linux Pixel Signature">
+</p>
 
 Beyond coding and cybersecurity, I enjoy writing, presenting, communicating ideas, exploring creative projects, and learning about the intersection of technology and human behavior.
 
